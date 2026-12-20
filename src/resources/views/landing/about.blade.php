@@ -1,11 +1,30 @@
+<!-- 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sobre nosotros</title>
 </head>
 <body>
-    <h1>Sobre nosotros</h1>
+    <header>
+        <h1>Sobre nosotros</h1>
+    </header>
+
+    <main>
+        <p>Información sobre nuestra empresa.</p>
+    </main>
+
+    <footer>
+        <p>Pie de página &copy; 2025</p>
+    </footer>
 </body>
-</html>
+</html> --> 
+
+@extends('landing.layouts.landing')
+@section('title', 'Sobre nosotros')
+@section('header')
+    <h1>Sobre nosotros</h1>
+@endsection
+@section('content')
+    <p>Información sobre nuestra empresa.</p>
+@endsection
