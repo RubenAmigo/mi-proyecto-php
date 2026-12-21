@@ -2,6 +2,14 @@ body {
     font-family: Arial, sans-serif;
     background-color: #f4f4f4;
 }
+.portada{
+    display: block;
+    max-width: 900px;
+    margin: 0 auto;
+    width: 100%;
+    height: auto;
+}
+
 h1 {
     color: darkblue;
 }

@@ -17,8 +17,6 @@
         @yield('content')
     </main>
 
-    <footer>
-        <p>Pie de página &copy; 2025</p>
-    </footer>
+        @include('_partials.footer')
 </body>
 </html>

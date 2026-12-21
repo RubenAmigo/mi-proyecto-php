@@ -1,29 +1,9 @@
-<!--
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>Inicio</title>    
-</head>
-<body>
-    <header>
-        <h1>Bienvenido a nuestra web</h1>
-    </header>
-
-    <main>
-        <p>Esta es la página de inicio.</p>
-    </main>
-
-    <footer>
-        <p>Pie de página &copy; 2025</p>
-    </footer>
-</body>
-</html> -->
-
 @extends('landing.layouts.landing')
-@section('title', 'Inicio')
+@section('title', 'Inicio - Press Start')
+
 @section('header')
-    <h1>Bienvenido a nuestra web</h1>
+    <h1>Press Start</h1>
+    <img src="{{ asset('assets/images/portada.png') }}" alt="Tienda de videojuegos Press Start" class="portada">
 @endsection
 @section('content')
     <p>Esta es la página de inicio.</p>
