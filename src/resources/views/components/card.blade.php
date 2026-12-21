@@ -1,19 +1,15 @@
-<div class="card">
-    <h2>{{ $title }}</h2>
-    <img src="{{ asset('assets/images/servicios.png') }}" alt="Servicio" width="128px">
-    <p>{{ $content }}</p>
-</div>
 
-
-{{-- 
-----Forma de escribirlo con X----
-@props(['title'])
+@props(['title', 'imagen', 'precio', 'consola', 'enlace'])
 <div class="card">
+    <img src="{{ asset($imagen)}}" alt="{{ $title }}">
     @isset($title)
         <h2>{{ $title }}</h2>
     @endisset
-    <div>
+    <ul>
+        <li>Precio: {{ $precio }}€</li>
+        <li>Consola: {{ $consola }}</li>
+    </ul>
         <p>{{ $slot }}</p>
-    </div>
+        <a href="{{ $enlace }}" target="_blank">Ver más</a>
 </div>
---}}
+

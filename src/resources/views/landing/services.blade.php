@@ -1,73 +1,50 @@
-<!--
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>Servicios</title>
-</head>
-<body>
-    <header>
-        <h1>Servicios</h1>
-    </header>
-
-    <main>
-        <p>Descripción de nuestros servicios.</p>
-    </main>
-
-    <footer>
-        <p>Pie de página &copy; 2025</p>
-    </footer>
-</body>
-</html> --> 
-
 @extends('landing.layouts.landing')
-@section('title', 'Servicios')
-@section('header')
-    <h1>Servicios</h1>
-@endsection
-@section('content')
-    @component('components.card')
-        @slot('title', 'Servicio 1')
-        @slot('content')
-        <p>Descripción breve del servicio 1.</p>
-        @endslot
-    @endcomponent
-    @component('components.card')
-        @slot('title', 'Servicio 2')
-        @slot('content')
-            <p>Descripción breve del servicio 2.</p>
-        @endslot
-    @endcomponent
-    @component('components.card')
-        @slot('title', 'Servicio 3')
-        @slot('content')
-            <p>Descripción breve del servicio 3.</p>
-        @endslot
-    @endcomponent
-@endsection
-
-{{-- 
----- Forma de escribirlo con X ----
-@extends('landing.layouts.landing')
-@section('title', 'Servicios')
+@section('title', 'Servicios - Press Start')
 
 @section('header')
     <h1>Servicios</h1>
 @endsection
 
 @section('content')
-    <x-card title="Servicio 1">
-        <p>Descripción breve del servicio 1.</p>
+<div class="cajas">
+    <x-card 
+    title="Phantom Blade 0" 
+    imagen="assets/images/phantom-blade-0.png"
+    precio="59,99"
+    consola="PlayStation 5"
+    enlace="https://www.playstation.com/es-es/games/phantom-blade-zero/"
+    >
+        S-GAME presenta Phantom Blade Zero, un juego hecho en 
+        Unreal Engine 5 que combina narrativa «wuxia» y acción 
+        frenética. Ponte en la piel de Soul, un guerrero al que 
+        le quedan 66 días de vida. Enfréntate a asesinos, 
+        revela conspiraciones y defiende tus valores a muerte.
     </x-card>
 
-    <x-card title="Servicio 2">
-        <p>Descripción breve del servicio 2.</p>
+    <x-card 
+    title="Expedition 33"
+    imagen="assets/images/expedition-33.png"
+    precio="49,99"
+    consola="PC"
+    enlace="https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/?l=spanish"
+    >
+        Guía a la expedición 33 en su viaje para destruir a la Peintresse 
+        para que no pinte la muerte. Explora un mundo inspirado por la 
+        Francia de la Belle Époque y combate enemigos únicos en este juego 
+        de rol por turnos con mecánicas en tiempo real.
     </x-card>
 
-    <x-card title="Servicio 3">
-        <p>Descripción breve del servicio 3.</p>
+    <x-card 
+    title="Helldivers 2"
+    imagen="assets/images/helldivers-2.png"
+    precio="39,99"
+    consola="PC"
+    enlace="https://store.steampowered.com/app/553850/HELLDIVERS_2/"
+    >
+        La última línea de ataque de la galaxia. Alístate en 
+        los Helldivers y únete a la lucha por la libertad en una 
+        galaxia hostil en un juego de disparos en tercera persona rápido, 
+        frenético y feroz.
     </x-card>
+</div>
 @endsection
-
-Cualquiera de las dos es válida.
---}}
