@@ -26,9 +26,15 @@ Route::get('/eliminar-nota', function () {
     return 'No hay notas para eliminar';
 });
 
-
-/* Route::view('/', 'home')-> name('home');
-Route::view('/about', 'about')-> name('about');
-Route::view('/contact', 'contact')-> name('contact');
-*/
-
+use App\Models\Employee;
+Route::get('/crear-empleado', function() {
+    $employee = new Employee();
+    $employee->emp_id = 1;
+    $employee->emp_firstname = 'Rubén';
+    $employee->emp_lastname = 'Amigó Lara';
+    $employee->emp_birth_date = "1994-03-02";
+    $employee->emp_hire_date = "2026-09-15";
+    $employee->salary = 2500;
+    $employee->save();
+    return 'Nota creada';
+    });
