@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\UserController;
 
 Route::view('/', 'landing.index')-> name('home');
 Route::view('/services', 'landing.services')->name('services');
@@ -27,6 +28,8 @@ Route::get('/eliminar-nota', function () {
 });
 
 use App\Models\Employee;
+use App\Models\User;
+
 Route::get('/crear-empleado', function() {
     $employee = new Employee();
     $employee->emp_id = 1;
@@ -38,3 +41,8 @@ Route::get('/crear-empleado', function() {
     $employee->save();
     return 'Nota creada';
     });
+
+Route::get('/', [UserController::class, 'index'])->name('user.index');
+
+Route::get('/create', [UserController::class, 'create'])->name('user.create');
+Route::get('/filter', [UserController::class, 'filter'])->name('user.filter');
