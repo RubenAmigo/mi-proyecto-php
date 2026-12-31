@@ -2,6 +2,8 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\UserController;
+use App\Http\Controllers\RecursoController;
+
 
 Route::view('/', 'landing.index')-> name('home');
 Route::view('/services', 'landing.services')->name('services');
@@ -46,3 +48,12 @@ Route::get('/', [UserController::class, 'index'])->name('user.index');
 
 Route::get('/create', [UserController::class, 'create'])->name('user.create');
 Route::get('/filter', [UserController::class, 'filter'])->name('user.filter');
+
+Route::get('/recursos', [RecursoController::class, 'index'])->name('recursos.index');
+Route::get('/recursos/create/{id}', [
+        RecursoController::class, 'createForUser'
+        ])->name('recursos.createForUser');
+
+Route::get('/usersWithResources', [
+                UserController::class, 'usersWithResources'
+                ])->name('users.withResources');
