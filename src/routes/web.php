@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\EmployeeController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\RecursoController;
@@ -57,3 +58,10 @@ Route::get('/recursos/create/{id}', [
 Route::get('/usersWithResources', [
                 UserController::class, 'usersWithResources'
                 ])->name('users.withResources');
+
+
+Route::get('/employee', [EmployeeController::class, 'index'])->name('employees.index');
+Route::get('/employee/by-Id', [EmployeeController::class, 'byId'])->name('employees.index');
+Route::get('/employee/by-lastname', [EmployeeController::class, 'byLastName'])->name('employees.index');
+
+
