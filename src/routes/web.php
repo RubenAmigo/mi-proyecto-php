@@ -60,7 +60,6 @@ Route::get('/usersWithResources', [
                 ])->name('users.withResources');
 
 
-Route::get('/employee', [EmployeeController::class, 'index'])->name('employees.index');
 Route::get('/employees/by-id', [EmployeeController::class, 'byId'])->name('employees.byId');
 Route::get('/employees/by-lastname', [EmployeeController::class, 'byLastName'])->name('employees.byLastName');
 Route::get('/employees/filter-letter', [EmployeeController::class, 'lastNameStartsWith'])->name('employees.lastNameStartsWith');
